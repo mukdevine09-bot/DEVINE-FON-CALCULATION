@@ -54,8 +54,8 @@ jobs:
           cd extracted/devine-fon-android
           npm install
           npx cap add android
-          npx cap sync android          bash scripts/apply-android-branding.sh
-
+          npx cap sync android         
+          bash scripts/apply-android-branding.sh
       - name: Build debug APK
         run: |
           cd extracted/devine-fon-android/android
